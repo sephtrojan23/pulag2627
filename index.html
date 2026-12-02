@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+header, footer {
+      background: green;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+
+
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: yellow;
+}
+
+li {
+  float: left;
+}
+
+li a, .dropbtn {
+  display: inline-block;
+  color: red;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: lightgreen;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: yellow;
+  min-width: 120px;
+}
+
+
+.dropdown-content a {
+  color: red;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+.dropdown-content a:hover {background-color: lightgreen;}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.container {
+      flex: 1;
+      display: flex;
+      height: 75%;
+    }
+nav.sidebar {
+      width: 150px;
+      background: #e6e6e6;
+      padding: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+    nav.sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    nav.sidebar li {
+      margin-bottom: 12px;
+    }
+    nav.sidebar a {
+      text-decoration: none;
+      color: #003366;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+
+main#content {
+      flex: 1;
+      padding: 20px;
+      background: #f8f8f8;
+      overflow-y: auto;
+    }
+
+</style>
+</head>
+
+<body>
+<header>
+<h2>SDIHS</h2>
+<h4>Santo Domingo Integrated High School</h4>
+<p>Brgy. Santo Domingo, Santa Rosa City, Laguna</p>
+</header>
+
+<ul>
+  <li><a href="https://depedsantarosa.ph/">Home</a></li>
+    <li class="dropdown">
+<li><a href="https://depedsantarosa.ph/">Guide</a></li>
+    <li class="dropdown">
+<li><a href="https://depedsantarosa.ph/">Content</a></li>
+    <li class="dropdown">
+<li><a href="https://depedsantarosa.ph/">Information</a></li>
+    <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Activities</a>
+    <div class="dropdown-content">
+      <a href="url">Activity 1</a>
+      <a href="url">Activity 2</a>
+      <a href="url">Activity #</a>
+    </div>
+  </li>
+  <li><a href="url">Assessment</a></li>
+ <li><a href="url">Enrichment Activity</a></li>
+  <li><a href="url">About</a></li>
+</ul>
+
+
+<div class="container">
+<nav class="sidebar">
+<ul>
+   <li><a onclick="loadContent('mission')">Content Standard</a></li>
+   <li><a onclick="loadContent('info1')">Performance Standard</a></li>
+   <li><a onclick="loadContent('info2')">Learning Competency</a></li>
+   <li><a onclick="loadContent('info3')">References</a></li>
+</ul>
+</nav>
+<main id="content">
+<h2>TECHNOLOGY AND LIVELIHOOD EDUCATION<br>ICT<br>Grade 9 and Grade 10</h2>    
+<h1>Computer Systems Servicing</h1>
+    
+  </main>
+</div>
+
+<footer>
+<p>&copy; Batang santo likas na mabait, matalino, at aktibo / 10 - Pulag</p>
+</footer>
+
+
+
+
+
+
+<script>
+  function loadContent(section) {
+    const content = document.getElementById('content');
+
+    if (section === 'mission') {
+      content.innerHTML =
+ `<h2>Content Standard</h2>
+<p>Demonstrate ...</p>`;
+    }
+      else if (section === 'info1') {
+      content.innerHTML = 
+`<h2>Performance Standard</h2>
+<p>...</p>`;
+    }    
+    else if (section === 'info2') {
+      content.innerHTML = 
+`<h2>Learning Competencies</h2>
+<p>...</p>`;
+    }
+else if (section === 'info3') {
+      content.innerHTML = 
+`<h2>References</h2>
+<p>...</p>`;
+    }
+  }
+</script>
+
+
+
+
+</body>
+</html>
+
+
